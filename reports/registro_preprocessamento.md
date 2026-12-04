@@ -11,8 +11,7 @@ nos algoritmos de classificação de sentimentos.
 - Normalização de espaços em branco.
 - Preservação de acentos, números e palavras de negação.
 - Remoção de textos vazios após a limpeza.
-- Identificação e remoção de textos normalizados
-  com sentimentos conflitantes.
+- Identificação e remoção de textos normalizados com sentimentos conflitantes.
 - Remoção de duplicatas após a normalização.
 
 ## Técnicas não aplicadas
@@ -36,12 +35,3 @@ Quantidade inicial: 20.000 avaliações.
 | Negativo   | 5.144      | 25,76%     |
 | Neutro     | 2.499      | 12,52%     |
 
-### Considerações
-O pré-processamento preservou aproximadamente
-99,83% dos registros da amostra inicial.
-
-Foram preservados acentos, números e palavras de
-negação, como "não", "nunca" e "jamais".
-
-Não foram aplicadas técnicas de remoção de stopwords,
-stemming ou lematização.

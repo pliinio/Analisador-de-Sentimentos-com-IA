@@ -1,0 +1,16 @@
+﻿Experimento,Classe,F1-score
+BoW + Naive Bayes,negativo,0.7885141294439381
+BoW + Naive Bayes,neutro,0.19756838905775076
+BoW + Naive Bayes,positivo,0.8761682242990654
+TF-IDF + Naive Bayes,negativo,0.7521834061135371
+TF-IDF + Naive Bayes,neutro,0.0
+TF-IDF + Naive Bayes,positivo,0.8514851485148515
+BoW + Regressão Logística,negativo,0.7976710334788938
+BoW + Regressão Logística,neutro,0.2835249042145594
+BoW + Regressão Logística,positivo,0.8794712286158631
+TF-IDF + Regressão Logística,negativo,0.8198581560283688
+TF-IDF + Regressão Logística,neutro,0.21766561514195584
+TF-IDF + Regressão Logística,positivo,0.8826111853407139
+BoW + Regressão Logística Balanceada,negativo,0.7984533591106815
+BoW + Regressão Logística Balanceada,neutro,0.35202761000862814
+BoW + Regressão Logística Balanceada,positivo,0.85

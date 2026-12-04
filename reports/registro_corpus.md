@@ -23,15 +23,13 @@
 - Notas 4 e 5: positivo.
 
 ## Preparação dos dados
-- Quantidade original de registros: PREENCHER
-- Quantidade de registros com texto ausente: PREENCHER
-- Quantidade de registros com nota ausente: PREENCHER
-- Quantidade de registros duplicados: PREENCHER
-- Tamanho da amostra utilizada: A DEFINIR
+- Quantidade original de registros: 132.373
+- Quantidade de registros com texto ausente: 3.275
+- Quantidade de registros duplicados: 69
+- Tamanho da amostra utilizada: 19.966
 
 ## Observações e limitações
-A nota atribuída pelo consumidor é uma aproximação do sentimento
-expresso no texto e pode não representar perfeitamente sua opinião.
+A nota atribuída pelo consumidor é uma aproximação do sentimento expresso no texto e pode não representar perfeitamente sua opinião.
 
 ## Resultados da inspeção inicial
 - Registros originais: 132.373
@@ -50,7 +48,6 @@ expresso no texto e pode não representar perfeitamente sua opinião.
 
 ### Amostra planejada
 20.000 avaliações, com amostragem estratificada.
-
 
 ## Tratamento de duplicatas
 A investigação identificou 2.374 textos repetidos após a
